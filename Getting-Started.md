@@ -1,0 +1,3 @@
+Firstly, you'll need to find yourself some Diamonds and Glowstone. They are the essentials of most things in this mod, and are required to do anything. Using 4 Diamonds surrounding a Block of Glowstone, you can make 2 Transmutation Shards. You'll need 8 of these Transmutation Shards surrounding a Block of Diamond, to make the basic Orb of Transmutation. Congratulations! Now you have the beginnings of something big, right in the palm of your hands!
+
+From here, you will need to get an altar. Recipes will be explained in fuller detail in a different page, for the altar, along with its functions.
