@@ -1,7 +1,7 @@
 Official WIP Voidaic Arcania Wiki
 
-* https://github.com/CammiePone/Voidaic-Arcania/wiki/Getting-Started[Getting Started]
-* https://github.com/CammiePone/Voidaic-Arcania/wiki/Altar-Infusions[Altar Infusions]
-* https://github.com/CammiePone/Voidaic-Arcania/wiki/3.-Void-Dimension[The Void]
+* https://github.com/CammiePone/Voidaic-Arcania/wiki/1.-Getting-Started[Getting Started]
+* https://github.com/CammiePone/Voidaic-Arcania/wiki/2.-Altar-Infusions[Altar Infusions]
+* https://github.com/CammiePone/Voidaic-Arcania/wiki/3.-The-Void[The Void]
 * Advancements (WIP)
 * Integrations (WIP)
