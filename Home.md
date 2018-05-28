@@ -1,4 +1,4 @@
-Voidaic Arcania Official Wiki
+# **Voidaic Arcania Official Wiki**
 
 This is the official wiki for the Voidaic Arcania Minecraft mod, developed by Camellias_ and ModMCdl, with assistance by Deadlus
 
