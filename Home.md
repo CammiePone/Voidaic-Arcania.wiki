@@ -6,5 +6,6 @@ This is the official wiki for the Voidaic Arcania Minecraft mod, developed by Ca
 * [[Altar Infusions]](https://github.com/CammiePone/Voidaic-Arcania/wiki/2.-Altar-Infusions)
 * [[The Void]](https://github.com/CammiePone/Voidaic-Arcania/wiki/3.-The-Void)
 * [[Arcane Botania]](https://github.com/CammiePone/Voidaic-Arcania/wiki/5.-Arcane-Botania)
+* Metallurgy (WIP)
 * Advancements (WIP)
 * Integrations (WIP)
