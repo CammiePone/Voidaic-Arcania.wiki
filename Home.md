@@ -1,6 +1,6 @@
 # **Voidaic Arcania Official Wiki**
 
-This is the official wiki for the Voidaic Arcania Minecraft mod, developed by Camellias_ and ModMCdl, with assistance by Deadlus
+This is the official wiki for the Voidaic Arcania Minecraft mod, developed by Camellias_ and ModMCdl, with assistance by Deadlus, and art from Tezdrone and TheMightyPlop.
 
 * [[Getting Started]](https://github.com/CammiePone/Voidaic-Arcania/wiki/1.-Getting-Started)
 * [[Altar Infusions]](https://github.com/CammiePone/Voidaic-Arcania/wiki/2.-Altar-Infusions)
