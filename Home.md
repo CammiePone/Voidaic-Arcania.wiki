@@ -8,4 +8,4 @@ This is the official wiki for the Voidaic Arcania Minecraft mod, developed by Ca
 * [[Arcane Botania]](https://github.com/CammiePone/Voidaic-Arcania/wiki/5.-Arcane-Botania)
 * Metallurgy (WIP)
 * [[Advancements and Challenges]](https://github.com/CammiePone/Voidaic-Arcania/wiki/7.-Advancements-and-Challenges)
-* Integrations (WIP)
+* [[Integrations and Compatibility]](https://github.com/CammiePone/Voidaic-Arcania/wiki/8.-Integrations-and-Compatibility)
