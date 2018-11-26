@@ -7,6 +7,6 @@ This is the official wiki for the Voidaic Arcania Minecraft mod, developed by Ca
 * [[The Void]](https://github.com/CammiePone/Voidaic-Arcania/wiki/3.-The-Void)
 * [[Arcane Botania]](https://github.com/CammiePone/Voidaic-Arcania/wiki/5.-Arcane-Botania)
 * [[Metallurgy]](https://github.com/CammiePone/Voidaic-Arcania/wiki/6.-Metallurgy)
-* [[Equipment](https://github.com/CammiePone/Voidaic-Arcania/wiki/7.-Equipment)]
+* [[Equipment]](https://github.com/CammiePone/Voidaic-Arcania/wiki/7.-Equipment)
 * [[Advancements and Challenges]](https://github.com/CammiePone/Voidaic-Arcania/wiki/7.-Advancements-and-Challenges)
 * [[Integrations and Compatibility]](https://github.com/CammiePone/Voidaic-Arcania/wiki/8.-Integrations-and-Compatibility)
