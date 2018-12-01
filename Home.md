@@ -1,6 +1,6 @@
 # **Voidaic Arcania Official Wiki**
 
-This is the official wiki for the Voidaic Arcania Minecraft mod.
+This is the official wiki for the Voidaic Arcania Minecraft mod. This is currently the only official source of information for the VA Mod, and is maintained by its developers. If there is any information missing, or anything you would like to see added, please get in touch with us via our [Discord Server](https://discord.gg/hArhPaX).
 
 * [[Getting Started]](https://github.com/CammiePone/Voidaic-Arcania/wiki/1.-Getting-Started)
 * [[Altar Infusions]](https://github.com/CammiePone/Voidaic-Arcania/wiki/2.-Altar-Infusions)
