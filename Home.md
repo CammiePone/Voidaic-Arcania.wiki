@@ -10,3 +10,4 @@ This is the official wiki for the Voidaic Arcania Minecraft mod. This is current
 * [[Equipment]](https://github.com/CammiePone/Voidaic-Arcania/wiki/7.-Equipment)
 * [[Advancements and Challenges]](https://github.com/CammiePone/Voidaic-Arcania/wiki/7.-Advancements-and-Challenges)
 * [[Integrations and Compatibility]](https://github.com/CammiePone/Voidaic-Arcania/wiki/8.1.-Integrations-and-Compatibility)
+* [[The Journal of Archmage Artemis]](https://github.com/CammiePone/Voidaic-Arcania/wiki/9.-The-Journal-of-Archmage-Artemis)
