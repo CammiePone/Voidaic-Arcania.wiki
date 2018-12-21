@@ -5,6 +5,7 @@ This is the official wiki for the Voidaic Arcania Minecraft mod. This is current
 * [[Getting Started]](https://github.com/CammiePone/Voidaic-Arcania/wiki/1.-Getting-Started)
 * [[Altar Infusions]](https://github.com/CammiePone/Voidaic-Arcania/wiki/2.-Altar-Infusions)
 * [[The Void]](https://github.com/CammiePone/Voidaic-Arcania/wiki/3.-The-Void)
+* [[Bottled Void Essence]](https://github.com/CammiePone/Voidaic-Arcania/wiki/4.-Bottled-Void-Essence)
 * [[Arcane Botania]](https://github.com/CammiePone/Voidaic-Arcania/wiki/5.-Arcane-Botania)
 * [[Metallurgy]](https://github.com/CammiePone/Voidaic-Arcania/wiki/6.-Metallurgy)
 * [[Equipment]](https://github.com/CammiePone/Voidaic-Arcania/wiki/7.-Equipment)
