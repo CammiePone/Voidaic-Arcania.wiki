@@ -1,3 +1,5 @@
+> **## NOTICE: Voidaic Arcania is currently being rewritten from the ground up. All of the information listed here is outdated, and will be updated as development continues. If you are playing version _0.3.0a_, the information here is still valid.**
+
 # **Voidaic Arcania Official Wiki**
 
 This is the official wiki for the Voidaic Arcania Minecraft mod. This is currently the only official source of information for the VA Mod, and is maintained by its developers. If there is any information missing, or anything you would like to see added, please get in touch with us via our [Discord Server](https://discord.gg/hArhPaX).
