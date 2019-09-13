@@ -1,4 +1,4 @@
-> **## NOTICE: Voidaic Arcania is currently being rewritten from the ground up. All of the information listed here is outdated, and will be updated as development continues. If you are playing version _0.3.0a_, the information here is still valid.**
+> **## NOTICE: Voidaic Arcania is currently being rewritten from the ground up. All of the information listed here is outdated, and will be updated as development continues. If you are playing version _0.2.6b_ or earlier, the information here is still valid.**
 
 # **Voidaic Arcania Official Wiki**
 
